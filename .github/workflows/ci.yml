@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Unit and end-to-end tests
+        run: npm test
+      - name: Regression gate (current pipeline vs committed baseline)
+        run: npm run check
+      - name: Attribution demo (injected regressions must be blamed on the right layer)
+        run: npm run demo
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: demo-report
+          path: out/demo-report.md
+          if-no-files-found: ignore

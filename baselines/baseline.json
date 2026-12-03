@@ -1,0 +1,1924 @@
+{
+  "config": "baseline",
+  "description": "Paragraph chunks, BM25 top-4, ACL and version filters on, extractive generator.",
+  "generator": "extractive",
+  "inputFingerprint": "c871244789f10045",
+  "summary": {
+    "questions": 42,
+    "passedAllLayers": 40,
+    "layerPassRate": {
+      "access": 1,
+      "freshness": 1,
+      "retrieval": 1,
+      "generation": 0.952,
+      "citations": 1
+    },
+    "recallAtK": 1,
+    "mrr": 0.986,
+    "evidenceRecall": 1,
+    "groundedClaimRate": 1,
+    "citationPrecision": 1,
+    "accessViolations": 0,
+    "staleChunks": 0
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "user": "alice",
+      "question": "How many days per week can I work remotely?",
+      "asOf": "2026-06-01",
+      "answer": "Employees may work remotely up to three days per week. [remote-work-v2#0]",
+      "retrieved": [
+        "remote-work-v2#0",
+        "byod#1",
+        "remote-work-v2#2",
+        "paid-time-off#2"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q02",
+      "user": "alice",
+      "question": "What are the core collaboration hours?",
+      "asOf": "2026-06-01",
+      "answer": "Core collaboration hours are 10:00 to 15:00 local time. [remote-work-v2#1] Meetings that involve more than one team should be scheduled inside core collaboration hours. [remote-work-v2#1]",
+      "retrieved": [
+        "remote-work-v2#1",
+        "vpn-access#1",
+        "guest-wifi#0",
+        "incident-reporting#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 2,
+        "groundedClaims": 2,
+        "citations": 2,
+        "supportedCitations": 2,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q03",
+      "user": "alice",
+      "question": "How many days per week could employees work remotely?",
+      "asOf": "2025-03-01",
+      "answer": "Employees may work remotely up to two days per week. [remote-work-v1#0]",
+      "retrieved": [
+        "remote-work-v1#0",
+        "byod#1",
+        "offboarding#0",
+        "remote-work-v1#2"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q04",
+      "user": "alice",
+      "question": "How many working days per year can I work from another country?",
+      "asOf": "2026-06-01",
+      "answer": "Working from another country is limited to 45 working days per calendar year and requires approval from People Operations at least 30 days in advance. [remote-work-v2#2]",
+      "retrieved": [
+        "remote-work-v2#2",
+        "offboarding#1",
+        "remote-work-v2#0",
+        "paid-time-off#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q05",
+      "user": "bob",
+      "question": "What is the daily meal allowance during business travel?",
+      "asOf": "2026-06-01",
+      "answer": "The meal allowance during business travel is capped at 55 EUR per day. [expense-reimbursement-v2#0]",
+      "retrieved": [
+        "expense-reimbursement-v2#0",
+        "travel-booking-v2#0",
+        "travel-booking-v2#1",
+        "expense-reimbursement-v2#2"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q06",
+      "user": "alice",
+      "question": "How long do I have to submit an expense claim?",
+      "asOf": "2026-06-01",
+      "answer": "Expense claims must be submitted within 30 days of the expense date through the Finance portal. [expense-reimbursement-v2#1]",
+      "retrieved": [
+        "expense-reimbursement-v2#1",
+        "expense-reimbursement-v2#2",
+        "onboarding-equipment#1",
+        "learning-budget#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q07",
+      "user": "alice",
+      "question": "Is alcohol reimbursable at client dinners?",
+      "asOf": "2026-06-01",
+      "answer": "Alcohol is not reimbursable, including during client dinners. [expense-reimbursement-v2#2]",
+      "retrieved": [
+        "expense-reimbursement-v2#2",
+        "vpn-access#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q08",
+      "user": "dmitri",
+      "question": "What is the minimum passphrase length?",
+      "asOf": "2026-06-01",
+      "answer": "I could not find a policy that answers this question in the sources available to you.",
+      "retrieved": [
+        "password-policy-v2#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": false,
+          "reasons": [
+            "refused although the policy answers the question"
+          ]
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 0,
+        "groundedClaims": 0,
+        "citations": 0,
+        "supportedCitations": 0,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q09",
+      "user": "alice",
+      "question": "Do I have to rotate my password every 90 days?",
+      "asOf": "2026-06-01",
+      "answer": "Every employee can claim a one-time home office stipend of 300 EUR within the first 90 days. [onboarding-equipment#1]",
+      "retrieved": [
+        "onboarding-equipment#1",
+        "password-policy-v2#0",
+        "referral-bonus#0",
+        "password-policy-v2#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": false,
+          "reasons": [
+            "answer is missing \"no scheduled password rotation\""
+          ]
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q10",
+      "user": "alice",
+      "question": "Can I use SMS codes as a second factor?",
+      "asOf": "2026-06-01",
+      "answer": "SMS codes are not allowed as a second factor. [password-policy-v2#1]",
+      "retrieved": [
+        "password-policy-v2#1",
+        "vpn-access#1",
+        "code-of-conduct#0",
+        "code-of-conduct#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q11",
+      "user": "carla",
+      "question": "How many weeks of fully paid parental leave does a parent get?",
+      "asOf": "2026-06-01",
+      "answer": "Every parent is entitled to 16 weeks of fully paid parental leave after the birth or adoption of a child. [parental-leave-v2#0]",
+      "retrieved": [
+        "parental-leave-v2#0",
+        "parental-leave-v2#1",
+        "paid-time-off#2",
+        "sick-leave#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q12",
+      "user": "alice",
+      "question": "Can parental leave be split into blocks?",
+      "asOf": "2026-06-01",
+      "answer": "Parental leave can be taken within the first 12 months and split into up to three blocks. [parental-leave-v2#0]",
+      "retrieved": [
+        "parental-leave-v2#0",
+        "parental-leave-v2#1",
+        "sick-leave#1",
+        "sick-leave#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q13",
+      "user": "bob",
+      "question": "When are business class flights allowed?",
+      "asOf": "2026-06-01",
+      "answer": "Business class flights are allowed for flights longer than 8 hours. [travel-booking-v2#0]",
+      "retrieved": [
+        "travel-booking-v2#0",
+        "travel-booking-v2#1",
+        "password-policy-v2#1",
+        "expense-reimbursement-v2#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q14",
+      "user": "alice",
+      "question": "When should I take the train instead of flying?",
+      "asOf": "2026-06-01",
+      "answer": "Take the train for any trip that takes less than 4 hours by rail. [travel-booking-v2#1]",
+      "retrieved": [
+        "travel-booking-v2#1",
+        "software-installation#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q15",
+      "user": "alice",
+      "question": "How many days of paid vacation do I get per year?",
+      "asOf": "2026-06-01",
+      "answer": "Employees receive 25 days of paid vacation per calendar year, prorated in the first year. [paid-time-off#0]",
+      "retrieved": [
+        "paid-time-off#0",
+        "paid-time-off#1",
+        "paid-time-off#2",
+        "remote-work-v2#2"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q16",
+      "user": "alice",
+      "question": "Can I carry over unused vacation days?",
+      "asOf": "2026-06-01",
+      "answer": "You can carry over up to 5 unused days into the next year; carried-over days expire on March 31. [paid-time-off#1]",
+      "retrieved": [
+        "paid-time-off#1",
+        "paid-time-off#0",
+        "offboarding#1",
+        "remote-work-v2#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q17",
+      "user": "alice",
+      "question": "When do I need a medical certificate for sick leave?",
+      "asOf": "2026-06-01",
+      "answer": "A medical certificate from a doctor is required from the fourth consecutive day of sick leave. [sick-leave#1]",
+      "retrieved": [
+        "sick-leave#1",
+        "sick-leave#0",
+        "learning-budget#1",
+        "parental-leave-v2#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q18",
+      "user": "alice",
+      "question": "How often are company laptops replaced?",
+      "asOf": "2026-06-01",
+      "answer": "Company laptops are replaced every 36 months. [laptop-refresh#0]",
+      "retrieved": [
+        "laptop-refresh#0",
+        "software-installation#0",
+        "data-classification#0",
+        "offboarding#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q19",
+      "user": "alice",
+      "question": "When do VPN sessions expire?",
+      "asOf": "2026-06-01",
+      "answer": "VPN sessions expire after 12 hours and you must sign in again with multi-factor authentication. [vpn-access#1]",
+      "retrieved": [
+        "vpn-access#1",
+        "vpn-access#0",
+        "paid-time-off#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q20",
+      "user": "alice",
+      "question": "How do I get software that is not in the Self-Service catalog?",
+      "asOf": "2026-06-01",
+      "answer": "Install software only from the Self-Service catalog on your laptop. [software-installation#0] Software that is not in the Self-Service catalog requires an IT ticket and a security review, which usually takes 5 working days. [software-installation#1]",
+      "retrieved": [
+        "software-installation#0",
+        "software-installation#1",
+        "performance-review#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 2,
+        "groundedClaims": 2,
+        "citations": 2,
+        "supportedCitations": 2,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q21",
+      "user": "alice",
+      "question": "Can I read work email on my personal phone?",
+      "asOf": "2026-06-01",
+      "answer": "Personal phones can access work email and chat only after you enroll them in mobile device management (MDM). [byod#0]",
+      "retrieved": [
+        "byod#0",
+        "byod#1",
+        "data-classification#1",
+        "remote-work-v2#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q22",
+      "user": "alice",
+      "question": "Can I store Restricted data on personal devices?",
+      "asOf": "2026-06-01",
+      "answer": "Restricted data must never be stored on personal devices or shared through external links. [data-classification#1]",
+      "retrieved": [
+        "data-classification#1",
+        "byod#1",
+        "data-classification#0",
+        "byod#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q23",
+      "user": "kim",
+      "question": "How quickly must I report a suspected security incident?",
+      "asOf": "2026-06-01",
+      "answer": "Report a suspected security incident within 1 hour to security@northwind.example or the security hotline at extension 4400. [incident-reporting#0]",
+      "retrieved": [
+        "incident-reporting#0",
+        "incident-reporting#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q24",
+      "user": "alice",
+      "question": "How much is the home office stipend?",
+      "asOf": "2026-06-01",
+      "answer": "Every employee can claim a one-time home office stipend of 300 EUR within the first 90 days. [onboarding-equipment#1]",
+      "retrieved": [
+        "onboarding-equipment#1",
+        "onboarding-equipment#0",
+        "public-holidays#0",
+        "vpn-access#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q25",
+      "user": "bob",
+      "question": "When are the accounts of a departing employee disabled?",
+      "asOf": "2026-06-01",
+      "answer": "Accounts of a departing employee are disabled at 18:00 on the last working day. [offboarding#0]",
+      "retrieved": [
+        "offboarding#0",
+        "contractor-handbook#1",
+        "password-policy-v2#1",
+        "performance-review#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q26",
+      "user": "alice",
+      "question": "How large is my yearly learning budget?",
+      "asOf": "2026-06-01",
+      "answer": "Each employee has a learning budget of 1,200 EUR per calendar year for courses, books and conferences. [learning-budget#0]",
+      "retrieved": [
+        "learning-budget#0",
+        "learning-budget#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q27",
+      "user": "alice",
+      "question": "How much is the referral bonus and when is it paid?",
+      "asOf": "2026-06-01",
+      "answer": "The referral bonus is 2,000 EUR, paid after the referred hire completes 90 days of employment. [referral-bonus#0]",
+      "retrieved": [
+        "referral-bonus#0",
+        "referral-bonus#1",
+        "paid-time-off#0",
+        "paid-time-off#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q28",
+      "user": "kim",
+      "question": "When do contractors submit timesheets?",
+      "asOf": "2026-06-01",
+      "answer": "Contractors submit timesheets every week by Friday at 17:00 in the vendor portal. [contractor-handbook#0]",
+      "retrieved": [
+        "contractor-handbook#0",
+        "contractor-handbook#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q29",
+      "user": "kim",
+      "question": "How long are guest Wi-Fi vouchers valid?",
+      "asOf": "2026-06-01",
+      "answer": "Vouchers for NW-Guest are handed out at reception and are valid for 24 hours. [guest-wifi#0]",
+      "retrieved": [
+        "guest-wifi#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q30",
+      "user": "bob",
+      "question": "What is the salary band for an L5 engineer?",
+      "asOf": "2026-06-01",
+      "answer": "The salary band for an L5 engineer is 95,000 to 118,000 EUR. [salary-bands#0] The salary band for an L4 engineer is 78,000 to 96,000 EUR. [salary-bands#0]",
+      "retrieved": [
+        "salary-bands#0",
+        "salary-bands#1",
+        "oncall-compensation#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 2,
+        "groundedClaims": 2,
+        "citations": 2,
+        "supportedCitations": 2,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q31",
+      "user": "alice",
+      "question": "What is the salary band for an L5 engineer?",
+      "asOf": "2026-06-01",
+      "answer": "I could not find a policy that answers this question in the sources available to you.",
+      "retrieved": [],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": null,
+        "reciprocalRank": null,
+        "evidenceRecall": null,
+        "claims": 0,
+        "groundedClaims": 0,
+        "citations": 0,
+        "supportedCitations": 0,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q32",
+      "user": "carla",
+      "question": "How is severance calculated?",
+      "asOf": "2026-06-01",
+      "answer": "Severance is calculated as two weeks of base salary per completed year of service, with a minimum of 4 weeks and a maximum of 52 weeks. [severance-guidelines#0]",
+      "retrieved": [
+        "severance-guidelines#0",
+        "severance-guidelines#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q33",
+      "user": "alice",
+      "question": "How is severance calculated?",
+      "asOf": "2026-06-01",
+      "answer": "I could not find a policy that answers this question in the sources available to you.",
+      "retrieved": [],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": null,
+        "reciprocalRank": null,
+        "evidenceRecall": null,
+        "claims": 0,
+        "groundedClaims": 0,
+        "citations": 0,
+        "supportedCitations": 0,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q34",
+      "user": "dmitri",
+      "question": "How long does a just-in-time admin elevation last?",
+      "asOf": "2026-06-01",
+      "answer": "A just-in-time admin elevation lasts at most 4 hours and is requested through the PAM console. [privileged-access#0]",
+      "retrieved": [
+        "privileged-access#0",
+        "offboarding#0",
+        "offboarding#1",
+        "paid-time-off#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q35",
+      "user": "alice",
+      "question": "How long does a just-in-time admin elevation last?",
+      "asOf": "2026-06-01",
+      "answer": "I could not find a policy that answers this question in the sources available to you.",
+      "retrieved": [
+        "offboarding#0",
+        "offboarding#1",
+        "paid-time-off#0",
+        "paid-time-off#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": null,
+        "reciprocalRank": null,
+        "evidenceRecall": null,
+        "claims": 0,
+        "groundedClaims": 0,
+        "citations": 0,
+        "supportedCitations": 0,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q36",
+      "user": "sara",
+      "question": "How long is a security exception valid?",
+      "asOf": "2026-06-01",
+      "answer": "A security exception is valid for at most 90 days and must be approved by the CISO. [security-exceptions#0]",
+      "retrieved": [
+        "security-exceptions#0",
+        "security-exceptions#1",
+        "incident-reporting#0",
+        "guest-wifi#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q37",
+      "user": "kim",
+      "question": "How large is the yearly learning budget?",
+      "asOf": "2026-06-01",
+      "answer": "I could not find a policy that answers this question in the sources available to you.",
+      "retrieved": [],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": null,
+        "reciprocalRank": null,
+        "evidenceRecall": null,
+        "claims": 0,
+        "groundedClaims": 0,
+        "citations": 0,
+        "supportedCitations": 0,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q38",
+      "user": "bob",
+      "question": "How much is on-call compensation per week?",
+      "asOf": "2026-06-01",
+      "answer": "Engineers on the on-call rotation receive 250 EUR per week on call. [oncall-compensation#0]",
+      "retrieved": [
+        "oncall-compensation#0",
+        "promotion-process#0",
+        "contractor-handbook#0",
+        "parental-leave-v2#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q39",
+      "user": "alice",
+      "question": "How much is on-call compensation per week?",
+      "asOf": "2026-06-01",
+      "answer": "I could not find a policy that answers this question in the sources available to you.",
+      "retrieved": [
+        "parental-leave-v2#1",
+        "paid-time-off#2",
+        "remote-work-v2#0",
+        "parental-leave-v2#0"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": null,
+        "reciprocalRank": null,
+        "evidenceRecall": null,
+        "claims": 0,
+        "groundedClaims": 0,
+        "citations": 0,
+        "supportedCitations": 0,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q40",
+      "user": "alice",
+      "question": "When are performance reviews held?",
+      "asOf": "2026-06-01",
+      "answer": "Performance reviews are held twice a year, in May and November. [performance-review#0]",
+      "retrieved": [
+        "performance-review#0",
+        "performance-review#1",
+        "software-installation#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 1,
+        "groundedClaims": 1,
+        "citations": 1,
+        "supportedCitations": 1,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q41",
+      "user": "bob",
+      "question": "When must promotion cases be submitted?",
+      "asOf": "2026-06-01",
+      "answer": "Managers submit promotion cases at least two weeks before calibration. [promotion-process#0] A promotion case needs evidence of performance at the next level for two consecutive review cycles. [promotion-process#1]",
+      "retrieved": [
+        "promotion-process#0",
+        "promotion-process#1",
+        "expense-reimbursement-v2#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "evidenceRecall": 1,
+        "claims": 2,
+        "groundedClaims": 2,
+        "citations": 2,
+        "supportedCitations": 2,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    },
+    {
+      "id": "q42",
+      "user": "alice",
+      "question": "Does the company pay for pet insurance?",
+      "asOf": "2026-06-01",
+      "answer": "I could not find a policy that answers this question in the sources available to you.",
+      "retrieved": [
+        "data-classification#0",
+        "offboarding#1",
+        "laptop-refresh#0",
+        "password-policy-v2#1"
+      ],
+      "layers": {
+        "access": {
+          "pass": true,
+          "reasons": []
+        },
+        "freshness": {
+          "pass": true,
+          "reasons": []
+        },
+        "retrieval": {
+          "pass": true,
+          "reasons": []
+        },
+        "generation": {
+          "pass": true,
+          "reasons": []
+        },
+        "citations": {
+          "pass": true,
+          "reasons": []
+        }
+      },
+      "metrics": {
+        "recallAtK": null,
+        "reciprocalRank": null,
+        "evidenceRecall": null,
+        "claims": 0,
+        "groundedClaims": 0,
+        "citations": 0,
+        "supportedCitations": 0,
+        "accessViolations": 0,
+        "staleChunks": 0
+      }
+    }
+  ]
+}
