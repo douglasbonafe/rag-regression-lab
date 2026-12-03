@@ -1,5 +1,7 @@
 # rag-regression-lab
 
+> **Demo project, demo pipeline.** This repository is a portfolio demo, so its CI is a demo too. To save GitHub Actions minutes it does not run on every push or pull request: it runs on a schedule, on the 1st and 16th of each month (about every 15 days), and on demand from the Actions tab. To use it as a real gate, add `push` and `pull_request` triggers back to the workflow. GitHub pauses scheduled workflows after 60 days without repository activity; re-enable them from the Actions tab.
+
 When a RAG change makes answers worse, a single "quality score" tells you *that* something broke, not *where*.
 This repo evaluates a small RAG pipeline layer by layer (**access, freshness, retrieval, generation, citations**)
 and, when a candidate regresses against a baseline, names the layer that broke.
@@ -142,7 +144,7 @@ test/                  Vitest suites
 
 ## CI
 
-`.github/workflows/ci.yml` runs on pushes and pull requests to `main`: `npm ci`, typecheck, tests, the
+`.github/workflows/ci.yml` runs on the 1st and 16th of each month and on demand: `npm ci`, typecheck, tests, the
 regression gate (`npm run check`, which also writes its report to the job summary), and the demo. The demo
 report is uploaded as an artifact. No secrets are needed.
 
