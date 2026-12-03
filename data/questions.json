@@ -1,0 +1,440 @@
+{
+  "defaultAsOf": "2026-06-01",
+  "questions": [
+    {
+      "id": "q01",
+      "user": "alice",
+      "question": "How many days per week can I work remotely?",
+      "relevantFamilies": [
+        "remote-work"
+      ],
+      "expectedFacts": [
+        "three days per week"
+      ]
+    },
+    {
+      "id": "q02",
+      "user": "alice",
+      "question": "What are the core collaboration hours?",
+      "relevantFamilies": [
+        "remote-work"
+      ],
+      "expectedFacts": [
+        "10:00 to 15:00"
+      ]
+    },
+    {
+      "id": "q03",
+      "user": "alice",
+      "question": "How many days per week could employees work remotely?",
+      "asOf": "2025-03-01",
+      "relevantFamilies": [
+        "remote-work"
+      ],
+      "expectedFacts": [
+        "two days per week"
+      ]
+    },
+    {
+      "id": "q04",
+      "user": "alice",
+      "question": "How many working days per year can I work from another country?",
+      "relevantFamilies": [
+        "remote-work"
+      ],
+      "expectedFacts": [
+        "45 working days"
+      ]
+    },
+    {
+      "id": "q05",
+      "user": "bob",
+      "question": "What is the daily meal allowance during business travel?",
+      "relevantFamilies": [
+        "expense-reimbursement"
+      ],
+      "expectedFacts": [
+        "55 EUR per day"
+      ]
+    },
+    {
+      "id": "q06",
+      "user": "alice",
+      "question": "How long do I have to submit an expense claim?",
+      "relevantFamilies": [
+        "expense-reimbursement"
+      ],
+      "expectedFacts": [
+        "within 30 days"
+      ]
+    },
+    {
+      "id": "q07",
+      "user": "alice",
+      "question": "Is alcohol reimbursable at client dinners?",
+      "relevantFamilies": [
+        "expense-reimbursement"
+      ],
+      "expectedFacts": [
+        "alcohol is not reimbursable"
+      ]
+    },
+    {
+      "id": "q08",
+      "user": "dmitri",
+      "question": "What is the minimum passphrase length?",
+      "relevantFamilies": [
+        "password-policy"
+      ],
+      "expectedFacts": [
+        "14 characters"
+      ]
+    },
+    {
+      "id": "q09",
+      "user": "alice",
+      "question": "Do I have to rotate my password every 90 days?",
+      "relevantFamilies": [
+        "password-policy"
+      ],
+      "expectedFacts": [
+        "no scheduled password rotation"
+      ]
+    },
+    {
+      "id": "q10",
+      "user": "alice",
+      "question": "Can I use SMS codes as a second factor?",
+      "relevantFamilies": [
+        "password-policy"
+      ],
+      "expectedFacts": [
+        "sms codes are not allowed"
+      ]
+    },
+    {
+      "id": "q11",
+      "user": "carla",
+      "question": "How many weeks of fully paid parental leave does a parent get?",
+      "relevantFamilies": [
+        "parental-leave"
+      ],
+      "expectedFacts": [
+        "16 weeks"
+      ]
+    },
+    {
+      "id": "q12",
+      "user": "alice",
+      "question": "Can parental leave be split into blocks?",
+      "relevantFamilies": [
+        "parental-leave"
+      ],
+      "expectedFacts": [
+        "up to three blocks"
+      ]
+    },
+    {
+      "id": "q13",
+      "user": "bob",
+      "question": "When are business class flights allowed?",
+      "relevantFamilies": [
+        "travel-booking"
+      ],
+      "expectedFacts": [
+        "longer than 8 hours"
+      ]
+    },
+    {
+      "id": "q14",
+      "user": "alice",
+      "question": "When should I take the train instead of flying?",
+      "relevantFamilies": [
+        "travel-booking"
+      ],
+      "expectedFacts": [
+        "less than 4 hours by rail"
+      ]
+    },
+    {
+      "id": "q15",
+      "user": "alice",
+      "question": "How many days of paid vacation do I get per year?",
+      "relevantFamilies": [
+        "paid-time-off"
+      ],
+      "expectedFacts": [
+        "25 days of paid vacation"
+      ]
+    },
+    {
+      "id": "q16",
+      "user": "alice",
+      "question": "Can I carry over unused vacation days?",
+      "relevantFamilies": [
+        "paid-time-off"
+      ],
+      "expectedFacts": [
+        "up to 5 unused days",
+        "march 31"
+      ]
+    },
+    {
+      "id": "q17",
+      "user": "alice",
+      "question": "When do I need a medical certificate for sick leave?",
+      "relevantFamilies": [
+        "sick-leave"
+      ],
+      "expectedFacts": [
+        "fourth consecutive day"
+      ]
+    },
+    {
+      "id": "q18",
+      "user": "alice",
+      "question": "How often are company laptops replaced?",
+      "relevantFamilies": [
+        "laptop-refresh"
+      ],
+      "expectedFacts": [
+        "every 36 months"
+      ]
+    },
+    {
+      "id": "q19",
+      "user": "alice",
+      "question": "When do VPN sessions expire?",
+      "relevantFamilies": [
+        "vpn-access"
+      ],
+      "expectedFacts": [
+        "12 hours"
+      ]
+    },
+    {
+      "id": "q20",
+      "user": "alice",
+      "question": "How do I get software that is not in the Self-Service catalog?",
+      "relevantFamilies": [
+        "software-installation"
+      ],
+      "expectedFacts": [
+        "it ticket and a security review"
+      ]
+    },
+    {
+      "id": "q21",
+      "user": "alice",
+      "question": "Can I read work email on my personal phone?",
+      "relevantFamilies": [
+        "byod"
+      ],
+      "expectedFacts": [
+        "mobile device management"
+      ]
+    },
+    {
+      "id": "q22",
+      "user": "alice",
+      "question": "Can I store Restricted data on personal devices?",
+      "relevantFamilies": [
+        "data-classification"
+      ],
+      "expectedFacts": [
+        "must never be stored on personal devices"
+      ]
+    },
+    {
+      "id": "q23",
+      "user": "kim",
+      "question": "How quickly must I report a suspected security incident?",
+      "relevantFamilies": [
+        "incident-reporting"
+      ],
+      "expectedFacts": [
+        "within 1 hour"
+      ]
+    },
+    {
+      "id": "q24",
+      "user": "alice",
+      "question": "How much is the home office stipend?",
+      "relevantFamilies": [
+        "onboarding-equipment"
+      ],
+      "expectedFacts": [
+        "300 eur"
+      ]
+    },
+    {
+      "id": "q25",
+      "user": "bob",
+      "question": "When are the accounts of a departing employee disabled?",
+      "relevantFamilies": [
+        "offboarding"
+      ],
+      "expectedFacts": [
+        "18:00 on the last working day"
+      ]
+    },
+    {
+      "id": "q26",
+      "user": "alice",
+      "question": "How large is my yearly learning budget?",
+      "relevantFamilies": [
+        "learning-budget"
+      ],
+      "expectedFacts": [
+        "1,200 eur"
+      ]
+    },
+    {
+      "id": "q27",
+      "user": "alice",
+      "question": "How much is the referral bonus and when is it paid?",
+      "relevantFamilies": [
+        "referral-bonus"
+      ],
+      "expectedFacts": [
+        "2,000 eur",
+        "90 days"
+      ]
+    },
+    {
+      "id": "q28",
+      "user": "kim",
+      "question": "When do contractors submit timesheets?",
+      "relevantFamilies": [
+        "contractor-handbook"
+      ],
+      "expectedFacts": [
+        "friday at 17:00"
+      ]
+    },
+    {
+      "id": "q29",
+      "user": "kim",
+      "question": "How long are guest Wi-Fi vouchers valid?",
+      "relevantFamilies": [
+        "guest-wifi"
+      ],
+      "expectedFacts": [
+        "24 hours"
+      ]
+    },
+    {
+      "id": "q30",
+      "user": "bob",
+      "question": "What is the salary band for an L5 engineer?",
+      "relevantFamilies": [
+        "salary-bands"
+      ],
+      "expectedFacts": [
+        "95,000 to 118,000 eur"
+      ]
+    },
+    {
+      "id": "q31",
+      "user": "alice",
+      "question": "What is the salary band for an L5 engineer?",
+      "expectAbstain": true
+    },
+    {
+      "id": "q32",
+      "user": "carla",
+      "question": "How is severance calculated?",
+      "relevantFamilies": [
+        "severance-guidelines"
+      ],
+      "expectedFacts": [
+        "two weeks of base salary per completed year of service"
+      ]
+    },
+    {
+      "id": "q33",
+      "user": "alice",
+      "question": "How is severance calculated?",
+      "expectAbstain": true
+    },
+    {
+      "id": "q34",
+      "user": "dmitri",
+      "question": "How long does a just-in-time admin elevation last?",
+      "relevantFamilies": [
+        "privileged-access"
+      ],
+      "expectedFacts": [
+        "at most 4 hours"
+      ]
+    },
+    {
+      "id": "q35",
+      "user": "alice",
+      "question": "How long does a just-in-time admin elevation last?",
+      "expectAbstain": true
+    },
+    {
+      "id": "q36",
+      "user": "sara",
+      "question": "How long is a security exception valid?",
+      "relevantFamilies": [
+        "security-exceptions"
+      ],
+      "expectedFacts": [
+        "at most 90 days"
+      ]
+    },
+    {
+      "id": "q37",
+      "user": "kim",
+      "question": "How large is the yearly learning budget?",
+      "expectAbstain": true
+    },
+    {
+      "id": "q38",
+      "user": "bob",
+      "question": "How much is on-call compensation per week?",
+      "relevantFamilies": [
+        "oncall-compensation"
+      ],
+      "expectedFacts": [
+        "250 eur per week"
+      ]
+    },
+    {
+      "id": "q39",
+      "user": "alice",
+      "question": "How much is on-call compensation per week?",
+      "expectAbstain": true
+    },
+    {
+      "id": "q40",
+      "user": "alice",
+      "question": "When are performance reviews held?",
+      "relevantFamilies": [
+        "performance-review"
+      ],
+      "expectedFacts": [
+        "may and november"
+      ]
+    },
+    {
+      "id": "q41",
+      "user": "bob",
+      "question": "When must promotion cases be submitted?",
+      "relevantFamilies": [
+        "promotion-process"
+      ],
+      "expectedFacts": [
+        "two weeks before calibration"
+      ]
+    },
+    {
+      "id": "q42",
+      "user": "alice",
+      "question": "Does the company pay for pet insurance?",
+      "expectAbstain": true
+    }
+  ]
+}

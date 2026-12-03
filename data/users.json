@@ -1,0 +1,8 @@
+[
+  { "id": "alice", "role": "Software engineer", "groups": ["all-employees"] },
+  { "id": "bob", "role": "Engineering manager", "groups": ["all-employees", "managers"] },
+  { "id": "carla", "role": "HR business partner", "groups": ["all-employees", "hr"] },
+  { "id": "dmitri", "role": "IT administrator", "groups": ["all-employees", "it-admins"] },
+  { "id": "sara", "role": "Security analyst", "groups": ["all-employees", "security"] },
+  { "id": "kim", "role": "External contractor", "groups": ["contractors"] }
+]

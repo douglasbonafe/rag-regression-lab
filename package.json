@@ -1,0 +1,23 @@
+{
+  "name": "rag-regression-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pinpoints RAG regressions by layer: retrieval, generation, freshness, citations, access",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "eval": "tsx src/cli/eval.ts",
+    "compare": "tsx src/cli/compare.ts",
+    "check": "tsx src/cli/check.ts",
+    "demo": "tsx src/cli/demo.ts",
+    "baseline:update": "tsx src/cli/eval.ts --config baseline --out baselines/baseline.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
