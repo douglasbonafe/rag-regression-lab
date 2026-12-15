@@ -46,10 +46,10 @@ export interface LabData {
   fingerprint: string;
 }
 
-export function loadLabData(dataDir = 'data'): LabData {
+export function loadLabData(dataDir = 'data', questionsPath = join(dataDir, 'questions.json')): LabData {
   const docs = loadCorpus(join(dataDir, 'corpus'));
   const users = loadUsers(join(dataDir, 'users.json'));
-  const dataset = loadDataset(join(dataDir, 'questions.json'));
+  const dataset = loadDataset(questionsPath);
   const fingerprint = createHash('sha256')
     .update(JSON.stringify({ docs, users, dataset }))
     .digest('hex')

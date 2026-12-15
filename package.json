@@ -4,7 +4,9 @@
   "private": true,
   "description": "Pinpoints RAG regressions by layer: retrieval, generation, freshness, citations, access",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -12,7 +14,10 @@
     "compare": "tsx src/cli/compare.ts",
     "check": "tsx src/cli/check.ts",
     "demo": "tsx src/cli/demo.ts",
-    "baseline:update": "tsx src/cli/eval.ts --config baseline --out baselines/baseline.json"
+    "baseline:update": "tsx src/cli/eval.ts --config baseline --out baselines/baseline.json",
+    "isolate": "tsx src/cli/isolate.ts",
+    "synth:sample": "tsx src/cli/synth-sample.ts",
+    "synth:review": "tsx src/cli/synth-review.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.7",

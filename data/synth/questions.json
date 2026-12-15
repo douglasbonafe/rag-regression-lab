@@ -1,0 +1,181 @@
+{
+  "defaultAsOf": "2026-06-01",
+  "questions": [
+    {
+      "id": "s-t02",
+      "user": "sara",
+      "question": "Which VPN client do I need to reach internal systems from outside the office?",
+      "relevantFamilies": [
+        "vpn-access"
+      ],
+      "expectedFacts": [
+        "NorthGate VPN client"
+      ]
+    },
+    {
+      "id": "s-t03",
+      "user": "carla",
+      "question": "How long does my passphrase have to be?",
+      "relevantFamilies": [
+        "password-policy"
+      ],
+      "expectedFacts": [
+        "at least 14 characters long"
+      ]
+    },
+    {
+      "id": "s-t06",
+      "user": "alice",
+      "question": "How long do I have to return my old laptop after the new one arrives?",
+      "relevantFamilies": [
+        "laptop-refresh"
+      ],
+      "expectedFacts": [
+        "within 10 working days"
+      ]
+    },
+    {
+      "id": "s-t09",
+      "user": "dmitri",
+      "question": "Above what amount does a learning expense need manager approval?",
+      "relevantFamilies": [
+        "learning-budget"
+      ],
+      "expectedFacts": [
+        "above 500 EUR"
+      ]
+    },
+    {
+      "id": "s-t14",
+      "user": "kim",
+      "question": "When do contractor accounts expire?",
+      "relevantFamilies": [
+        "contractor-handbook"
+      ],
+      "expectedFacts": [
+        "on the last day of the contract"
+      ]
+    },
+    {
+      "id": "s-t20",
+      "user": "alice",
+      "question": "Can IT wipe my personal data on an enrolled phone?",
+      "relevantFamilies": [
+        "byod"
+      ],
+      "expectedFacts": [
+        "never your personal data"
+      ]
+    },
+    {
+      "id": "s-t26",
+      "user": "bob",
+      "question": "How many days do I have to return company equipment after my last day?",
+      "relevantFamilies": [
+        "offboarding"
+      ],
+      "expectedFacts": [
+        "within 5 working days"
+      ]
+    },
+    {
+      "id": "s-t27",
+      "user": "alice",
+      "question": "What equipment do new hires get on their first day?",
+      "relevantFamilies": [
+        "onboarding-equipment"
+      ],
+      "expectedFacts": [
+        "a laptop, a monitor and a headset"
+      ]
+    },
+    {
+      "id": "s-t34",
+      "user": "sara",
+      "question": "How many floating holidays do employees get per year?",
+      "relevantFamilies": [
+        "public-holidays"
+      ],
+      "expectedFacts": [
+        "2 floating holidays"
+      ]
+    },
+    {
+      "id": "s-t41",
+      "user": "sara",
+      "question": "By what time do I need to notify my manager when I am sick?",
+      "relevantFamilies": [
+        "sick-leave"
+      ],
+      "expectedFacts": [
+        "before 10:00"
+      ]
+    },
+    {
+      "id": "s-t48",
+      "user": "bob",
+      "question": "When are contractor timesheets due?",
+      "relevantFamilies": [
+        "contractor-handbook"
+      ],
+      "expectedFacts": [
+        "every week by Friday at 17:00"
+      ]
+    },
+    {
+      "id": "s-t49",
+      "user": "carla",
+      "question": "How far in advance must absences longer than three days be requested?",
+      "relevantFamilies": [
+        "paid-time-off"
+      ],
+      "expectedFacts": [
+        "at least two weeks in advance"
+      ]
+    },
+    {
+      "id": "s-t55",
+      "user": "dmitri",
+      "question": "Where am I allowed to install software from?",
+      "relevantFamilies": [
+        "software-installation"
+      ],
+      "expectedFacts": [
+        "Self-Service catalog"
+      ]
+    },
+    {
+      "id": "s-t56",
+      "user": "carla",
+      "question": "Who must review a severance agreement before it is shared with the employee?",
+      "relevantFamilies": [
+        "severance-guidelines"
+      ],
+      "expectedFacts": [
+        "review by Legal"
+      ]
+    },
+    {
+      "id": "s-t58",
+      "user": "sara",
+      "question": "What are the data classification levels?",
+      "relevantFamilies": [
+        "data-classification"
+      ],
+      "expectedFacts": [
+        "Public, Internal, Confidential or Restricted"
+      ]
+    },
+    {
+      "id": "s-t59",
+      "user": "kim",
+      "question": "Should I investigate a suspected incident myself?",
+      "relevantFamilies": [
+        "incident-reporting"
+      ],
+      "expectedFacts": [
+        "Do not try to investigate a suspected incident yourself"
+      ]
+    }
+  ]
+}

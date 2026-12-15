@@ -17,7 +17,7 @@ export interface PipelineOutput {
 
 export class RagPipeline {
   readonly retriever: Retriever;
-  private readonly generator: Generator;
+  readonly generator: Generator;
 
   constructor(
     readonly config: PipelineConfig,

@@ -92,6 +92,92 @@ The baseline passes 40 of 42 questions. The two failures are kept because they a
   ("...within the first 90 days"). It is grounded and correctly cited, and still wrong. This is why generation
   correctness and citation faithfulness are scored separately.
 
+## Retrieval or generation? Ask by substitution
+
+Layer order is a rule: when retrieval and generation both fail, retrieval gets the blame. That rule is
+usually right and sometimes wrong. `npm run isolate` checks it with a counterfactual: for each answerable
+question it runs the same generator a second time on an **oracle context** (the gold evidence, from
+in-force documents the user may read, cut with the pipeline's own chunking) and a third time on the same
+evidence cut with the shipped chunking. Then:
+
+| Verdict | Live answer | Live context | Oracle answer | Oracle with reference chunking |
+|---|---|---|---|---|
+| ok | right | passes checks | | |
+| lucky | right | fails a check (stale, leaked, missing evidence) | | |
+| retrieval | wrong | | right | |
+| chunking | wrong | | wrong | right |
+| generation | wrong | passes checks | wrong | wrong |
+| both | wrong | fails a check | wrong | wrong |
+
+On the hand-labeled set (36 answerable questions):
+
+| Config | ok | lucky | retrieval | chunking | generation | both | Layer-order root cause |
+|---|---:|---:|---:|---:|---:|---:|---|
+| baseline | 34 | 0 | 0 | 0 | 2 | 0 | reference |
+| bad-chunking | 4 | 0 | 1 | 29 | 1 | 1 | retrieval (31 regressed) |
+| stale-index | 18 | 4 | 12 | 0 | 0 | 2 | freshness (19 regressed) |
+| acl-filter-dropped | 21 | 13 | 0 | 0 | 0 | 2 | access (20 regressed) |
+| citation-off-by-one | 34 | 0 | 0 | 0 | 2 | 0 | citations (34 regressed) |
+| prompt-example-leak | 0 | 0 | 0 | 0 | 36 | 0 | generation (35 regressed) |
+
+What the substitution adds:
+
+- **bad-chunking**: layer order splits it 19 retrieval / 12 generation. Substitution says 29 of 31 are the
+  chunker: the generator fails even on perfectly retrieved 8-word windows, and succeeds on the same evidence
+  cut into paragraphs. Neither "retrieval" nor "generation" is the fix; the chunker is.
+- **acl-filter-dropped**: 13 answers are still right, built from context the user should never have seen.
+  An eval that only grades the final answer scores this regression as harmless.
+- **stale-index**: 4 answers are right by luck (the old version said the same thing), 12 are fixed by
+  correct retrieval.
+- **citation-off-by-one** is invisible to both answer and context checks. Only the citation layer sees it.
+- The two baseline failures (q08, q09) are generation failures with correct context, which is where the
+  layer checks already put them.
+
+Refusal questions are excluded from the substitution (there is no gold evidence to substitute).
+
+## A synthetic test set, generated and reviewed
+
+`data/synth/` holds a second question set built the way most teams build one, plus the review that
+filters it:
+
+1. `npm run synth:sample` samples 60 (paragraph, user) tasks from the whole corpus with a fixed seed
+   (`tasks.json`). Like a naive job, it samples superseded versions and documents the user cannot read.
+2. A question writer gets one paragraph and the asking user's role (`PROMPT.md`) and returns a question
+   plus a verbatim answer span (`candidates.json`). **These 60 candidates were written by Claude Opus 5.5
+   in an authoring session, following `PROMPT.md`; no live model API is called in this repo.** Re-run
+   the step with a recorded model to reproduce it with a different writer.
+3. `npm run synth:review` runs the automated checks, which use the metadata the writer never saw, then
+   applies the decisions in `review.json` and writes `questions.json`.
+
+| Stage | Rejected | Remaining |
+|---|---:|---:|
+| generated | | 60 |
+| answer span not in source | 0 | 60 |
+| answer in the question | 1 | 59 |
+| asking user cannot read the source | 16 | 43 |
+| source not in force on the eval date | 7 | 36 |
+| answer also in another policy | 0 | 36 |
+| duplicate of an existing question (same policy, token Jaccard >= 0.6) | 18 | 18 |
+| review | 2 | 16 |
+
+**About the review step:** `review.json` currently holds a model review pass (Claude Opus 5.5), not a
+person's. It is marked as pending human sign-off, and the 16 should not be quoted as human-reviewed until
+someone confirms or changes those 18 decisions.
+
+What the synthetic set shows when it runs next to the hand-labeled one:
+
+- It reaches the same root cause for all five injected regressions (`test/synth.test.ts`).
+- It is **easier**: 6 of the 16 accepted questions use only words that appear in their source paragraph.
+  The same fact the baseline fails on with the human wording (q08, "What is the minimum passphrase
+  length?") passes with the synthetic wording (s-t03, "How long does my passphrase have to be?").
+- It is **narrower**: no refusal questions (the writer only writes answerable ones), and few questions on
+  versioned policies, because those sources were the stale ones the checks removed. The stale index
+  regresses 4 of 16 synthetic questions against 19 of 42 hand-labeled ones.
+- Nearly a third of the candidates (18 of 60) duplicated questions a person had already written.
+
+The synthetic set is a cheap way to widen coverage of the corpus. It is not a replacement for questions
+written by people who know where the system breaks.
+
 ## Commands
 
 | Command | What it does |
@@ -103,6 +189,9 @@ The baseline passes 40 of 42 questions. The two failures are kept because they a
 | `npm run check` | Evaluates the current baseline config and compares it with the committed `baselines/baseline.json`; exits 1 on any regression |
 | `npm run demo` | Runs the baseline and all injected regressions and checks the attributions |
 | `npm run baseline:update` | Regenerates `baselines/baseline.json` after an intentional change |
+| `npm run isolate -- [--questions file] [--out file.md]` | Retrieval vs generation by substitution, for every config |
+| `npm run synth:sample` | Re-samples `data/synth/tasks.json` (seeded, reproducible) |
+| `npm run synth:review -- [--write data/synth/questions.json]` | Automated checks + review decisions over the synthetic candidates; prints the funnel |
 
 Example: evaluate one regression and compare it yourself.
 
@@ -134,10 +223,13 @@ threshold. Only the request/response handling is unit-tested (with a fake `fetch
 data/corpus/*.md       34 policy documents: front matter (id, family, version, effective, supersedes, acl) + body
 data/users.json        6 users and their groups
 data/questions.json    42 questions: user, optional asOf date, relevant families + expected facts, or expectAbstain
+data/synth/            synthetic set: sampled tasks, writer prompt, candidates, review decisions, accepted questions
 src/rag/               text utils, chunker, BM25, retriever (version + ACL filters), extractive and LLM generators,
                        pipeline, baseline and injected-regression configs
-src/eval/              dataset loader, answer/citation parser, per-layer checks, run summary, comparison, report
-src/cli/               eval, compare, check, demo
+src/eval/              dataset loader, answer/citation parser, per-layer checks, run summary, comparison, report,
+                       oracle-context isolation
+src/synth/             task sampler and the automated review checks
+src/cli/               eval, compare, check, demo, isolate, synth-sample, synth-review
 baselines/baseline.json  committed reference run used by the CI gate
 test/                  Vitest suites
 ```

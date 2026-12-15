@@ -1,0 +1,77 @@
+{
+  "reviewer": "claude-opus-5-5, model review pass on 2026-12-15. Pending human sign-off: a person must confirm or change these decisions before the numbers are quoted as human-reviewed.",
+  "decisions": {
+    "t02": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t03": {
+      "decision": "accept",
+      "note": "Correct, but the question reuses the policy's own words; see the leakage note in the report."
+    },
+    "t06": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t09": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t14": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t16": {
+      "decision": "reject",
+      "note": "'Short trip' is undefined; the policy rule is about rail time, so a correct answer depends on facts the question does not give."
+    },
+    "t18": {
+      "decision": "reject",
+      "note": "Answerable from common sense without the policy; it cannot tell a grounded answer from a guessed one."
+    },
+    "t20": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t26": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t27": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t34": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t41": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t48": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t49": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t55": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t56": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t58": {
+      "decision": "accept",
+      "note": ""
+    },
+    "t59": {
+      "decision": "accept",
+      "note": ""
+    }
+  }
+}

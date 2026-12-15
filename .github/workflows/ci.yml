@@ -30,9 +30,17 @@ jobs:
         run: npm run check
       - name: Attribution demo (injected regressions must be blamed on the right layer)
         run: npm run demo
+      - name: Retrieval vs generation by substitution (hand-labeled and synthetic sets)
+        run: |
+          npm run isolate
+          npm run isolate -- --questions data/synth/questions.json --out out/isolate-synth.md
+      - name: Synthetic set funnel
+        run: npm run synth:review
       - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: demo-report
-          path: out/demo-report.md
+          path: |
+            out/demo-report.md
+            out/isolate*.md
           if-no-files-found: ignore
