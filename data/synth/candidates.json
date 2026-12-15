@@ -1,0 +1,425 @@
+{
+  "writer": "claude-opus-5-5, authoring session 2026-12-15, prompt in PROMPT.md (no live API call; re-run with a recorded model when a key is available)",
+  "candidates": [
+    {
+      "task": "t01",
+      "docId": "byod",
+      "user": "alice",
+      "question": "Can I read work email on my personal phone?",
+      "answer": "enroll them in mobile device management"
+    },
+    {
+      "task": "t02",
+      "docId": "vpn-access",
+      "user": "sara",
+      "question": "Which VPN client do I need to reach internal systems from outside the office?",
+      "answer": "NorthGate VPN client"
+    },
+    {
+      "task": "t03",
+      "docId": "password-policy-v2",
+      "user": "carla",
+      "question": "How long does my passphrase have to be?",
+      "answer": "at least 14 characters long"
+    },
+    {
+      "task": "t04",
+      "docId": "parental-leave-v3",
+      "user": "bob",
+      "question": "How many weeks of paid parental leave does a parent get?",
+      "answer": "20 weeks"
+    },
+    {
+      "task": "t05",
+      "docId": "performance-review",
+      "user": "sara",
+      "question": "How often are performance reviews held?",
+      "answer": "twice a year, in May and November"
+    },
+    {
+      "task": "t06",
+      "docId": "laptop-refresh",
+      "user": "alice",
+      "question": "How long do I have to return my old laptop after the new one arrives?",
+      "answer": "within 10 working days"
+    },
+    {
+      "task": "t07",
+      "docId": "remote-work-v2",
+      "user": "dmitri",
+      "question": "How many working days per year can I work from another country?",
+      "answer": "45 working days per calendar year"
+    },
+    {
+      "task": "t08",
+      "docId": "guest-wifi",
+      "user": "carla",
+      "question": "How long is a guest Wi-Fi voucher valid?",
+      "answer": "valid for 24 hours"
+    },
+    {
+      "task": "t09",
+      "docId": "learning-budget",
+      "user": "dmitri",
+      "question": "Above what amount does a learning expense need manager approval?",
+      "answer": "above 500 EUR"
+    },
+    {
+      "task": "t10",
+      "docId": "offboarding",
+      "user": "kim",
+      "question": "At what time are a departing employee's accounts disabled?",
+      "answer": "18:00 on the last working day"
+    },
+    {
+      "task": "t11",
+      "docId": "laptop-refresh",
+      "user": "kim",
+      "question": "How often are company laptops replaced?",
+      "answer": "every 36 months"
+    },
+    {
+      "task": "t12",
+      "docId": "expense-reimbursement-v2",
+      "user": "alice",
+      "question": "Is alcohol reimbursable during client dinners?",
+      "answer": "Alcohol is not reimbursable"
+    },
+    {
+      "task": "t13",
+      "docId": "expense-reimbursement-v2",
+      "user": "bob",
+      "question": "What is the daily meal allowance during business travel?",
+      "answer": "55 EUR per day"
+    },
+    {
+      "task": "t14",
+      "docId": "contractor-handbook",
+      "user": "kim",
+      "question": "When do contractor accounts expire?",
+      "answer": "on the last day of the contract"
+    },
+    {
+      "task": "t15",
+      "docId": "promotion-process",
+      "user": "sara",
+      "question": "How many review cycles of next-level performance does a promotion case need?",
+      "answer": "two consecutive review cycles"
+    },
+    {
+      "task": "t16",
+      "docId": "travel-booking-v2",
+      "user": "dmitri",
+      "question": "Should I take the train or fly for a short trip?",
+      "answer": "less than 4 hours by rail"
+    },
+    {
+      "task": "t17",
+      "docId": "travel-booking-v1",
+      "user": "sara",
+      "question": "When are business class flights allowed?",
+      "answer": "longer than 6 hours"
+    },
+    {
+      "task": "t18",
+      "docId": "code-of-conduct",
+      "user": "bob",
+      "question": "Is harassment tolerated?",
+      "answer": "never tolerated"
+    },
+    {
+      "task": "t19",
+      "docId": "oncall-compensation",
+      "user": "carla",
+      "question": "How much is on-call paid per week?",
+      "answer": "250 EUR per week"
+    },
+    {
+      "task": "t20",
+      "docId": "byod",
+      "user": "alice",
+      "question": "Can IT wipe my personal data on an enrolled phone?",
+      "answer": "never your personal data"
+    },
+    {
+      "task": "t21",
+      "docId": "salary-bands",
+      "user": "carla",
+      "question": "What is the salary band for an L5 engineer?",
+      "answer": "95,000 to 118,000 EUR"
+    },
+    {
+      "task": "t22",
+      "docId": "parental-leave-v2",
+      "user": "carla",
+      "question": "How many weeks of paid parental leave do parents get?",
+      "answer": "16 weeks"
+    },
+    {
+      "task": "t23",
+      "docId": "travel-booking-v2",
+      "user": "sara",
+      "question": "For which flights is business class allowed?",
+      "answer": "longer than 8 hours"
+    },
+    {
+      "task": "t24",
+      "docId": "remote-work-v1",
+      "user": "bob",
+      "question": "How many days per week can employees work remotely?",
+      "answer": "two days per week"
+    },
+    {
+      "task": "t25",
+      "docId": "expense-reimbursement-v1",
+      "user": "alice",
+      "question": "Within how many days must expense claims be submitted?",
+      "answer": "within 60 days"
+    },
+    {
+      "task": "t26",
+      "docId": "offboarding",
+      "user": "bob",
+      "question": "How many days do I have to return company equipment after my last day?",
+      "answer": "within 5 working days"
+    },
+    {
+      "task": "t27",
+      "docId": "onboarding-equipment",
+      "user": "alice",
+      "question": "What equipment do new hires get on their first day?",
+      "answer": "a laptop, a monitor and a headset"
+    },
+    {
+      "task": "t28",
+      "docId": "severance-guidelines",
+      "user": "dmitri",
+      "question": "How is severance calculated?",
+      "answer": "two weeks of base salary per completed year of service"
+    },
+    {
+      "task": "t29",
+      "docId": "data-classification",
+      "user": "dmitri",
+      "question": "Can restricted data be stored on personal devices?",
+      "answer": "must never be stored on personal devices"
+    },
+    {
+      "task": "t30",
+      "docId": "referral-bonus",
+      "user": "kim",
+      "question": "How much is the referral bonus?",
+      "answer": "2,000 EUR"
+    },
+    {
+      "task": "t31",
+      "docId": "privileged-access",
+      "user": "kim",
+      "question": "How often is privileged access reviewed?",
+      "answer": "every quarter"
+    },
+    {
+      "task": "t32",
+      "docId": "security-exceptions",
+      "user": "alice",
+      "question": "Where are approved security exceptions recorded?",
+      "answer": "in the risk register"
+    },
+    {
+      "task": "t33",
+      "docId": "remote-work-v2",
+      "user": "dmitri",
+      "question": "How many days a week may I work remotely?",
+      "answer": "three days per week"
+    },
+    {
+      "task": "t34",
+      "docId": "public-holidays",
+      "user": "sara",
+      "question": "How many floating holidays do employees get per year?",
+      "answer": "2 floating holidays"
+    },
+    {
+      "task": "t35",
+      "docId": "remote-work-v1",
+      "user": "kim",
+      "question": "How many working days per calendar year can I work from another country?",
+      "answer": "20 working days"
+    },
+    {
+      "task": "t36",
+      "docId": "learning-budget",
+      "user": "kim",
+      "question": "What is the yearly learning budget per employee?",
+      "answer": "1,200 EUR per calendar year"
+    },
+    {
+      "task": "t37",
+      "docId": "security-exceptions",
+      "user": "dmitri",
+      "question": "How long is a security exception valid?",
+      "answer": "at most 90 days"
+    },
+    {
+      "task": "t38",
+      "docId": "vpn-access",
+      "user": "dmitri",
+      "question": "When do VPN sessions expire?",
+      "answer": "after 12 hours"
+    },
+    {
+      "task": "t39",
+      "docId": "performance-review",
+      "user": "alice",
+      "question": "Are ratings calibrated across teams before they are shared?",
+      "answer": "calibrated across teams"
+    },
+    {
+      "task": "t40",
+      "docId": "paid-time-off",
+      "user": "bob",
+      "question": "How many unused vacation days can I carry over into the next year?",
+      "answer": "up to 5 unused days"
+    },
+    {
+      "task": "t41",
+      "docId": "sick-leave",
+      "user": "sara",
+      "question": "By what time do I need to notify my manager when I am sick?",
+      "answer": "before 10:00"
+    },
+    {
+      "task": "t42",
+      "docId": "promotion-process",
+      "user": "sara",
+      "question": "How far before calibration must managers submit promotion cases?",
+      "answer": "at least two weeks before calibration"
+    },
+    {
+      "task": "t43",
+      "docId": "password-policy-v1",
+      "user": "bob",
+      "question": "How often do passwords have to be rotated?",
+      "answer": "every 90 days"
+    },
+    {
+      "task": "t44",
+      "docId": "privileged-access",
+      "user": "sara",
+      "question": "How long does a just-in-time admin elevation last?",
+      "answer": "at most 4 hours"
+    },
+    {
+      "task": "t45",
+      "docId": "parental-leave-v3",
+      "user": "dmitri",
+      "question": "How far in advance do I notify People Operations before parental leave starts?",
+      "answer": "at least 8 weeks"
+    },
+    {
+      "task": "t46",
+      "docId": "expense-reimbursement-v2",
+      "user": "alice",
+      "question": "Within how many days must I submit an expense claim?",
+      "answer": "within 30 days"
+    },
+    {
+      "task": "t47",
+      "docId": "sick-leave",
+      "user": "kim",
+      "question": "From which day of sick leave do I need a medical certificate?",
+      "answer": "fourth consecutive day"
+    },
+    {
+      "task": "t48",
+      "docId": "contractor-handbook",
+      "user": "bob",
+      "question": "When are contractor timesheets due?",
+      "answer": "every week by Friday at 17:00"
+    },
+    {
+      "task": "t49",
+      "docId": "paid-time-off",
+      "user": "carla",
+      "question": "How far in advance must absences longer than three days be requested?",
+      "answer": "at least two weeks in advance"
+    },
+    {
+      "task": "t50",
+      "docId": "paid-time-off",
+      "user": "carla",
+      "question": "How many days of paid vacation do employees receive per year?",
+      "answer": "25 days of paid vacation"
+    },
+    {
+      "task": "t51",
+      "docId": "salary-bands",
+      "user": "sara",
+      "question": "When are salary bands reviewed?",
+      "answer": "every April"
+    },
+    {
+      "task": "t52",
+      "docId": "password-policy-v2",
+      "user": "sara",
+      "question": "Are SMS codes allowed as a second factor?",
+      "answer": "SMS codes are not allowed"
+    },
+    {
+      "task": "t53",
+      "docId": "parental-leave-v1",
+      "user": "dmitri",
+      "question": "How many weeks of parental leave are fully paid?",
+      "answer": "12 weeks"
+    },
+    {
+      "task": "t54",
+      "docId": "onboarding-equipment",
+      "user": "dmitri",
+      "question": "How much is the home office stipend?",
+      "answer": "300 EUR"
+    },
+    {
+      "task": "t55",
+      "docId": "software-installation",
+      "user": "dmitri",
+      "question": "Where am I allowed to install software from?",
+      "answer": "Self-Service catalog"
+    },
+    {
+      "task": "t56",
+      "docId": "severance-guidelines",
+      "user": "carla",
+      "question": "Who must review a severance agreement before it is shared with the employee?",
+      "answer": "review by Legal"
+    },
+    {
+      "task": "t57",
+      "docId": "remote-work-v1",
+      "user": "kim",
+      "question": "What are the core collaboration hours?",
+      "answer": "10:00 to 16:00 local time"
+    },
+    {
+      "task": "t58",
+      "docId": "data-classification",
+      "user": "sara",
+      "question": "What are the data classification levels?",
+      "answer": "Public, Internal, Confidential or Restricted"
+    },
+    {
+      "task": "t59",
+      "docId": "incident-reporting",
+      "user": "kim",
+      "question": "Should I investigate a suspected incident myself?",
+      "answer": "Do not try to investigate a suspected incident yourself"
+    },
+    {
+      "task": "t60",
+      "docId": "software-installation",
+      "user": "kim",
+      "question": "How long does a security review for software outside the catalog usually take?",
+      "answer": "5 working days"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "task": "t01",
+    "docId": "byod",
+    "paragraph": 0,
+    "text": "Personal phones can access work email and chat only after you enroll them in mobile device management (MDM).",
+    "user": "alice"
+  },
+  {
+    "task": "t02",
+    "docId": "vpn-access",
+    "paragraph": 0,
+    "text": "The NorthGate VPN client is required to reach internal systems from outside the office.",
+    "user": "sara"
+  },
+  {
+    "task": "t03",
+    "docId": "password-policy-v2",
+    "paragraph": 0,
+    "text": "Passphrases must be at least 14 characters long. There is no scheduled password rotation; change your passphrase immediately if you suspect it was exposed.",
+    "user": "carla"
+  },
+  {
+    "task": "t04",
+    "docId": "parental-leave-v3",
+    "paragraph": 0,
+    "text": "Every parent is entitled to 20 weeks of fully paid parental leave after the birth or adoption of a child. Parental leave can be taken within the first 18 months and split into up to four blocks.",
+    "user": "bob"
+  },
+  {
+    "task": "t05",
+    "docId": "performance-review",
+    "paragraph": 0,
+    "text": "Performance reviews are held twice a year, in May and November. Each review starts with a written self-assessment.",
+    "user": "sara"
+  },
+  {
+    "task": "t06",
+    "docId": "laptop-refresh",
+    "paragraph": 1,
+    "text": "The old device must be returned to IT within 10 working days after the new one arrives.",
+    "user": "alice"
+  },
+  {
+    "task": "t07",
+    "docId": "remote-work-v2",
+    "paragraph": 2,
+    "text": "Working from another country is limited to 45 working days per calendar year and requires approval from People Operations at least 30 days in advance.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t08",
+    "docId": "guest-wifi",
+    "paragraph": 0,
+    "text": "Visitors use the NW-Guest network. Vouchers for NW-Guest are handed out at reception and are valid for 24 hours.",
+    "user": "carla"
+  },
+  {
+    "task": "t09",
+    "docId": "learning-budget",
+    "paragraph": 1,
+    "text": "Any single learning expense above 500 EUR needs approval from your manager.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t10",
+    "docId": "offboarding",
+    "paragraph": 0,
+    "text": "Accounts of a departing employee are disabled at 18:00 on the last working day.",
+    "user": "kim"
+  },
+  {
+    "task": "t11",
+    "docId": "laptop-refresh",
+    "paragraph": 0,
+    "text": "Company laptops are replaced every 36 months. Request a replacement through the IT portal once your device is eligible.",
+    "user": "kim"
+  },
+  {
+    "task": "t12",
+    "docId": "expense-reimbursement-v2",
+    "paragraph": 2,
+    "text": "Alcohol is not reimbursable, including during client dinners.",
+    "user": "alice"
+  },
+  {
+    "task": "t13",
+    "docId": "expense-reimbursement-v2",
+    "paragraph": 0,
+    "text": "The meal allowance during business travel is capped at 55 EUR per day. Hotel costs are reimbursed at the actual amount up to the city rate published by Finance.",
+    "user": "bob"
+  },
+  {
+    "task": "t14",
+    "docId": "contractor-handbook",
+    "paragraph": 1,
+    "text": "Contractor accounts expire automatically on the last day of the contract unless the sponsoring manager extends them.",
+    "user": "kim"
+  },
+  {
+    "task": "t15",
+    "docId": "promotion-process",
+    "paragraph": 1,
+    "text": "A promotion case needs evidence of performance at the next level for two consecutive review cycles.",
+    "user": "sara"
+  },
+  {
+    "task": "t16",
+    "docId": "travel-booking-v2",
+    "paragraph": 1,
+    "text": "Economy class is the default for every other flight. Take the train for any trip that takes less than 4 hours by rail.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t17",
+    "docId": "travel-booking-v1",
+    "paragraph": 0,
+    "text": "All flights and hotels must be booked through the TravelDesk portal. Business class flights are allowed for flights longer than 6 hours.",
+    "user": "sara"
+  },
+  {
+    "task": "t18",
+    "docId": "code-of-conduct",
+    "paragraph": 0,
+    "text": "Treat colleagues, customers and partners with respect. Harassment and discrimination are never tolerated.",
+    "user": "bob"
+  },
+  {
+    "task": "t19",
+    "docId": "oncall-compensation",
+    "paragraph": 0,
+    "text": "Engineers on the on-call rotation receive 250 EUR per week on call. Each incident handled outside working hours is paid an extra 50 EUR.",
+    "user": "carla"
+  },
+  {
+    "task": "t20",
+    "docId": "byod",
+    "paragraph": 1,
+    "text": "IT can remotely wipe the work profile on an enrolled personal phone, but never your personal data.",
+    "user": "alice"
+  },
+  {
+    "task": "t21",
+    "docId": "salary-bands",
+    "paragraph": 0,
+    "text": "The salary band for an L4 engineer is 78,000 to 96,000 EUR. The salary band for an L5 engineer is 95,000 to 118,000 EUR. The salary band for an L6 engineer is 120,000 to 148,000 EUR.",
+    "user": "carla"
+  },
+  {
+    "task": "t22",
+    "docId": "parental-leave-v2",
+    "paragraph": 0,
+    "text": "Every parent is entitled to 16 weeks of fully paid parental leave after the birth or adoption of a child. Parental leave can be taken within the first 12 months and split into up to three blocks.",
+    "user": "carla"
+  },
+  {
+    "task": "t23",
+    "docId": "travel-booking-v2",
+    "paragraph": 0,
+    "text": "All flights and hotels must be booked through the TravelDesk portal. Business class flights are allowed for flights longer than 8 hours.",
+    "user": "sara"
+  },
+  {
+    "task": "t24",
+    "docId": "remote-work-v1",
+    "paragraph": 0,
+    "text": "Employees may work remotely up to two days per week. Remote days must be agreed with your manager in advance and recorded in the team calendar.",
+    "user": "bob"
+  },
+  {
+    "task": "t25",
+    "docId": "expense-reimbursement-v1",
+    "paragraph": 1,
+    "text": "Expense claims must be submitted within 60 days of the expense date through the Finance portal. Receipts are required for every item.",
+    "user": "alice"
+  },
+  {
+    "task": "t26",
+    "docId": "offboarding",
+    "paragraph": 1,
+    "text": "All company equipment must be returned within 5 working days after the last working day.",
+    "user": "bob"
+  },
+  {
+    "task": "t27",
+    "docId": "onboarding-equipment",
+    "paragraph": 0,
+    "text": "New hires receive a laptop, a monitor and a headset on their first day.",
+    "user": "alice"
+  },
+  {
+    "task": "t28",
+    "docId": "severance-guidelines",
+    "paragraph": 0,
+    "text": "Severance is calculated as two weeks of base salary per completed year of service, with a minimum of 4 weeks and a maximum of 52 weeks.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t29",
+    "docId": "data-classification",
+    "paragraph": 1,
+    "text": "Restricted data must never be stored on personal devices or shared through external links.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t30",
+    "docId": "referral-bonus",
+    "paragraph": 0,
+    "text": "The referral bonus is 2,000 EUR, paid after the referred hire completes 90 days of employment.",
+    "user": "kim"
+  },
+  {
+    "task": "t31",
+    "docId": "privileged-access",
+    "paragraph": 1,
+    "text": "Privileged access is reviewed every quarter by IT Security.",
+    "user": "kim"
+  },
+  {
+    "task": "t32",
+    "docId": "security-exceptions",
+    "paragraph": 1,
+    "text": "Every approved exception is recorded in the risk register with a named owner.",
+    "user": "alice"
+  },
+  {
+    "task": "t33",
+    "docId": "remote-work-v2",
+    "paragraph": 0,
+    "text": "Employees may work remotely up to three days per week. Remote days must be agreed with your manager in advance and recorded in the team calendar.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t34",
+    "docId": "public-holidays",
+    "paragraph": 0,
+    "text": "The offices are closed from December 24 to January 1. Employees also get 2 floating holidays per year that can be used for any cultural or religious occasion.",
+    "user": "sara"
+  },
+  {
+    "task": "t35",
+    "docId": "remote-work-v1",
+    "paragraph": 2,
+    "text": "Working from another country is limited to 20 working days per calendar year and requires approval from People Operations at least 30 days in advance.",
+    "user": "kim"
+  },
+  {
+    "task": "t36",
+    "docId": "learning-budget",
+    "paragraph": 0,
+    "text": "Each employee has a learning budget of 1,200 EUR per calendar year for courses, books and conferences.",
+    "user": "kim"
+  },
+  {
+    "task": "t37",
+    "docId": "security-exceptions",
+    "paragraph": 0,
+    "text": "A security exception is valid for at most 90 days and must be approved by the CISO.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t38",
+    "docId": "vpn-access",
+    "paragraph": 1,
+    "text": "VPN sessions expire after 12 hours and you must sign in again with multi-factor authentication.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t39",
+    "docId": "performance-review",
+    "paragraph": 1,
+    "text": "Ratings are calibrated across teams before they are shared with employees.",
+    "user": "alice"
+  },
+  {
+    "task": "t40",
+    "docId": "paid-time-off",
+    "paragraph": 1,
+    "text": "You can carry over up to 5 unused days into the next year; carried-over days expire on March 31.",
+    "user": "bob"
+  },
+  {
+    "task": "t41",
+    "docId": "sick-leave",
+    "paragraph": 0,
+    "text": "If you are sick, notify your manager before 10:00 on the first day of absence.",
+    "user": "sara"
+  },
+  {
+    "task": "t42",
+    "docId": "promotion-process",
+    "paragraph": 0,
+    "text": "Managers submit promotion cases at least two weeks before calibration.",
+    "user": "sara"
+  },
+  {
+    "task": "t43",
+    "docId": "password-policy-v1",
+    "paragraph": 0,
+    "text": "Passwords must be at least 8 characters long and contain a number and a symbol. Passwords must be rotated every 90 days.",
+    "user": "bob"
+  },
+  {
+    "task": "t44",
+    "docId": "privileged-access",
+    "paragraph": 0,
+    "text": "Administrators use a separate admin account for privileged work. A just-in-time admin elevation lasts at most 4 hours and is requested through the PAM console.",
+    "user": "sara"
+  },
+  {
+    "task": "t45",
+    "docId": "parental-leave-v3",
+    "paragraph": 1,
+    "text": "Notify People Operations at least 8 weeks before the first block starts.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t46",
+    "docId": "expense-reimbursement-v2",
+    "paragraph": 1,
+    "text": "Expense claims must be submitted within 30 days of the expense date through the Finance portal. Receipts are required for items above 25 EUR.",
+    "user": "alice"
+  },
+  {
+    "task": "t47",
+    "docId": "sick-leave",
+    "paragraph": 1,
+    "text": "A medical certificate from a doctor is required from the fourth consecutive day of sick leave.",
+    "user": "kim"
+  },
+  {
+    "task": "t48",
+    "docId": "contractor-handbook",
+    "paragraph": 0,
+    "text": "Contractors submit timesheets every week by Friday at 17:00 in the vendor portal.",
+    "user": "bob"
+  },
+  {
+    "task": "t49",
+    "docId": "paid-time-off",
+    "paragraph": 2,
+    "text": "Request absences longer than three days at least two weeks in advance in the HR portal.",
+    "user": "carla"
+  },
+  {
+    "task": "t50",
+    "docId": "paid-time-off",
+    "paragraph": 0,
+    "text": "Employees receive 25 days of paid vacation per calendar year, prorated in the first year.",
+    "user": "carla"
+  },
+  {
+    "task": "t51",
+    "docId": "salary-bands",
+    "paragraph": 1,
+    "text": "Salary bands are reviewed every April by People Operations and Finance.",
+    "user": "sara"
+  },
+  {
+    "task": "t52",
+    "docId": "password-policy-v2",
+    "paragraph": 1,
+    "text": "Multi-factor authentication is mandatory for every company account and must use a hardware key or an authenticator app. SMS codes are not allowed as a second factor.",
+    "user": "sara"
+  },
+  {
+    "task": "t53",
+    "docId": "parental-leave-v1",
+    "paragraph": 0,
+    "text": "Every parent is entitled to 12 weeks of fully paid parental leave after the birth or adoption of a child. Parental leave must be taken in a single block within the first 6 months.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t54",
+    "docId": "onboarding-equipment",
+    "paragraph": 1,
+    "text": "Every employee can claim a one-time home office stipend of 300 EUR within the first 90 days.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t55",
+    "docId": "software-installation",
+    "paragraph": 0,
+    "text": "Install software only from the Self-Service catalog on your laptop.",
+    "user": "dmitri"
+  },
+  {
+    "task": "t56",
+    "docId": "severance-guidelines",
+    "paragraph": 1,
+    "text": "Every severance agreement requires a review by Legal before it is shared with the employee.",
+    "user": "carla"
+  },
+  {
+    "task": "t57",
+    "docId": "remote-work-v1",
+    "paragraph": 1,
+    "text": "Core collaboration hours are 10:00 to 16:00 local time. Meetings that involve more than one team should be scheduled inside core collaboration hours.",
+    "user": "kim"
+  },
+  {
+    "task": "t58",
+    "docId": "data-classification",
+    "paragraph": 0,
+    "text": "Company data is classified as Public, Internal, Confidential or Restricted.",
+    "user": "sara"
+  },
+  {
+    "task": "t59",
+    "docId": "incident-reporting",
+    "paragraph": 1,
+    "text": "Do not try to investigate a suspected incident yourself, and do not delete any evidence.",
+    "user": "kim"
+  },
+  {
+    "task": "t60",
+    "docId": "software-installation",
+    "paragraph": 1,
+    "text": "Software that is not in the Self-Service catalog requires an IT ticket and a security review, which usually takes 5 working days.",
+    "user": "kim"
+  }
+]
